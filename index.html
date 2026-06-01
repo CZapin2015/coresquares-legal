@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoreSquares Privacy Policy</title>
+<!--
+  CONFIRM BEFORE PUBLISHING (Corey):
+  1. Children / families: This policy assumes CoreSquares is a MIXED-AUDIENCE app
+     (general audience that also appeals to kids), NOT one declared "primarily
+     child-directed" in the Play Console. If you set the target age group to
+     include under-13 / declare it a Families app, the children's section and the
+     ads section must say non-personalized ads are served to ALL users (not just
+     "where it participates"), and you must use a Google-certified families ads SDK.
+     Confirm your actual Play Console "Target audience and content" answer.
+  2. AdMob personalized vs non-personalized: this policy is written conservatively
+     for non-personalized ads in regulated/family contexts. If you intentionally
+     serve PERSONALIZED ads to adult users, adjust the AdMob section accordingly.
+  3. Firebase Analytics retention: text says "default up to 14 months". Set the
+     actual retention in Firebase console and make sure it matches this number.
+  4. Package name com.coresquares.coresquares — confirm it matches the final
+     applicationId you publish under.
+  5. Account / cloud save section is forward-looking (feature not shipped). Keep
+     it only if you still intend to add sign-in; otherwise it is harmless but you
+     can drop it.
+-->
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    color: #1c1c1e;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #141416; }
+    a { color: #6db3ff; }
+    code { background: #2a2a2e; }
+    hr { border-color: #333; }
+  }
+  h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.2rem; border-bottom: 1px solid rgba(127,127,127,0.25); padding-bottom: 0.3rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  .meta { color: #6b6b6f; font-size: 0.9rem; margin-bottom: 1.5rem; }
+  a { color: #0a66c2; }
+  code { background: #f0f0f2; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+  blockquote {
+    border-left: 3px solid rgba(127,127,127,0.4);
+    margin: 1rem 0;
+    padding: 0.2rem 1rem;
+    color: #6b6b6f;
+    font-size: 0.95rem;
+  }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0.3rem 0; }
+  .contact { margin-top: 1rem; }
+</style>
+</head>
+<body>
+
+<h1>CoreSquares Privacy Policy</h1>
+<p class="meta"><strong>Effective date:</strong> June 1, 2026 &nbsp;&middot;&nbsp; <strong>Last updated:</strong> June 1, 2026</p>
+
+<p>I am Corey Zapin, the solo developer of CoreSquares ("the app", package name <code>com.coresquares.coresquares</code>). This policy explains what the app collects, what it does not, who the third parties are, and the choices you have. I wrote it in plain language because I want you to actually be able to read it.</p>
+
+<p>If anything here is unclear, email me at <a href="mailto:coreyzapin@gmail.com">coreyzapin@gmail.com</a>.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>There is no login. The app does not ask you for your name, email, or phone number to play.</li>
+  <li>Your game progress and settings are stored on your own device.</li>
+  <li>The app uses Google Firebase (Crashlytics and Analytics) to understand crashes and rough usage, and it may show ads through Google AdMob. Those Google services collect limited technical and usage data as described below.</li>
+  <li>If you buy anything, the purchase is processed by Google Play. I receive a record that the purchase happened, not your payment card details.</li>
+  <li>I do not sell your data, and I do not build advertising profiles about you myself.</li>
+</ul>
+
+<h2>What the app stores on your device</h2>
+<p>The app saves the following locally using Android's standard key-value storage (SharedPreferences). This data lives on your device and is not sent to me:</p>
+<ul>
+  <li>Which levels you have completed and your star or move scores.</li>
+  <li>Which worlds you have unlocked or revealed.</li>
+  <li>Audio volume and other in-app settings.</li>
+  <li>Your hint balance and any content packs, single worlds, or subscription entitlements you own.</li>
+</ul>
+<p>If you uninstall the app or clear its data, this information is deleted. I never receive a copy of it.</p>
+
+<h2>Information collected by third-party services</h2>
+<p>The app includes software development kits (SDKs) from Google. These services collect data on their own systems, governed by Google's own privacy terms. I have configured the app to collect as little as is practical.</p>
+
+<h3>Firebase Crashlytics (crash reporting)</h3>
+<p>When the app crashes or hits a fatal error, Crashlytics records a diagnostic report so I can fix the problem. A report can include:</p>
+<ul>
+  <li>The type of crash and a stack trace.</li>
+  <li>The device model, operating system version, and app version.</li>
+  <li>A randomly generated installation identifier.</li>
+</ul>
+<p>These reports do not contain your name or contact details. I use them only to diagnose and fix stability problems.</p>
+
+<h3>Firebase Analytics and Google Play Services (usage measurement)</h3>
+<p>Analytics gives me anonymous, aggregate insight into how the app is used, for example which levels are reached and how often the app is opened. It may collect:</p>
+<ul>
+  <li>App events such as opening the app, starting a level, completing a level, and using a hint.</li>
+  <li>Approximate device and region information and a randomly generated app-instance identifier.</li>
+</ul>
+<p>Firebase relies on Google Play Services, which is present on most Android devices. I use this data only to understand which parts of the game work and which need attention. I do not use it to identify you.</p>
+
+<h3>Google AdMob (advertising)</h3>
+<p>The app may show advertising through Google AdMob, including optional rewarded video ads that you can choose to watch in exchange for an in-game hint. Ads are never forced on you to continue playing, and a paid subscription removes ads entirely.</p>
+<p>To serve, frequency-cap, and measure ads, and to fight fraud and invalid traffic, AdMob may access a device advertising identifier (on Android, the Advertising ID) and similar technical signals. Where I serve non-personalized ads, those ads use contextual information (such as the app being shown and rough location) rather than a profile of your past behavior, but AdMob may still process a limited identifier for the operational reasons above.</p>
+<p>You can learn how Google uses data from apps that use its services here: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<blockquote>Note: AdMob is part of the planned launch configuration. If a given release of the app does not yet include ads, this section describes how ads behave once they are enabled.</blockquote>
+
+<h3>Purchases and subscriptions (Google Play Billing)</h3>
+<p>Some worlds and packs are paid, and the app offers a subscription and consumable hint packs. All payments are processed by Google Play Billing. I do not see or store your credit card number, billing address, or other payment details. Google handles that.</p>
+<p>What I do receive and store is a record of what you are entitled to, for example that a pack or world is unlocked, that a subscription is active and when it renews or expires, and your hint balance. Most of this is kept on your device so the app knows what to unlock. To validate a purchase and restore it across devices or reinstalls, the app queries Google Play, and Google processes that transaction under its own terms. Refunds, payment methods, and subscription cancellation are managed through your Google Play account.</p>
+
+<h2>Account sign-in and cloud save (not in the app today)</h2>
+<p>The app currently has no account and no cloud save. Everything is anonymous and on-device.</p>
+<p>If I add optional account sign-in or cloud save in a future version, it will be opt-in. If you choose to use it, I would collect the minimum needed to sync your progress, such as a sign-in identifier from your chosen provider and your saved game data. I will update this policy and the effective date before any such feature ships, and I will not silently start collecting account data under this version.</p>
+
+<h2>Children's privacy (COPPA and Google Play Families)</h2>
+<p>CoreSquares is suitable for a general audience, and parts of it (the school and grade framing, the playful pack themes) appeal to children. I take that seriously.</p>
+<ul>
+  <li>I do not knowingly collect personal information from children.</li>
+  <li>The app does not require an account and does not ask any player for personal details.</li>
+  <li>Where the app participates in Google Play's families program or is directed to a mixed audience, any ads shown are non-personalized, which is the standard required for child-directed and mixed-audience apps.</li>
+  <li>I follow the Google Play Families Policy and the U.S. Children's Online Privacy Protection Act (COPPA) principle that child-directed experiences must not build advertising profiles of children.</li>
+</ul>
+<p>If you are a parent or guardian and you believe I have somehow received personal information from your child, email me at <a href="mailto:coreyzapin@gmail.com">coreyzapin@gmail.com</a> and I will delete it.</p>
+
+<h2>Your rights and choices (GDPR, UK GDPR, CCPA, and consent)</h2>
+<p>If you are in the European Economic Area, the United Kingdom, California, or another region with similar laws, you have rights over your personal data, including the right to access, correct, or delete it, and the right to object to certain processing. I do not sell personal information.</p>
+<ul>
+  <li><strong>Consent.</strong> Where the law requires consent before analytics or ads process your data, the app presents a consent choice on first launch in those regions (using Google's User Messaging Platform consent flow). You can decline, and you can change your choice later from the app's privacy or settings screen.</li>
+  <li><strong>Ads personalization.</strong> Your device's "Reset advertising ID" and "Opt out of Ads Personalization" settings apply to the ads you see in the app.</li>
+  <li><strong>Legal basis.</strong> Where consent is not the basis, I rely on legitimate interest in keeping the app stable (crash reporting) and understanding aggregate usage (analytics), kept to the minimum needed.</li>
+</ul>
+<p>To exercise any right, or to ask me to request deletion of data held by the Google services above, email <a href="mailto:coreyzapin@gmail.com">coreyzapin@gmail.com</a>. You also control much of this directly: clearing the app's data removes everything stored on your device.</p>
+
+<h2>Data retention</h2>
+<ul>
+  <li>Data stored on your device stays until you clear the app's data or uninstall it.</li>
+  <li>Crash reports in Firebase Crashlytics are retained by Google for up to about 90 days.</li>
+  <li>Firebase Analytics data is retained according to the retention window I configure in Firebase, after which Google deletes or aggregates it; the default is up to 14 months.</li>
+  <li>Purchase and subscription records held by Google Play are retained under Google's policies. Entitlement flags the app keeps on your device are removed when you clear the app's data.</li>
+</ul>
+
+<h2>Data I do not collect</h2>
+<ul>
+  <li>I do not collect your name, email address, or phone number to play.</li>
+  <li>There is no account, login, or social sign-in in the current version.</li>
+  <li>I do not access your contacts, photos, microphone, camera, or precise GPS location.</li>
+  <li>I do not see your payment card details.</li>
+  <li>I do not sell or rent any data to anyone.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Game data stays on your device. The limited diagnostic, usage, advertising, and purchase data described above is transmitted to Google over encrypted connections and handled under Google's security practices.</p>
+
+<h2>Changes to this policy</h2>
+<p>If I change how the app handles data, I will update this page and change the "Last updated" date above. Significant changes will be reflected in the app or its store listing.</p>
+
+<h2>Contact</h2>
+<p>CoreSquares is a solo project. If you have any question about privacy, email me directly:</p>
+<p class="contact"><strong>Corey Zapin</strong><br>
+<a href="mailto:coreyzapin@gmail.com">coreyzapin@gmail.com</a></p>
+
+</body>
+</html>
